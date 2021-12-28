@@ -36,3 +36,20 @@ Pointer itself has 8 BYTE SIZE
    `printf("%p\n", p);`
 
 `}`
+
+POINTER INCREMENT DECREMENT EXAMPLE
+
+`#include <stdio.h>`
+
+ `int main(void)`
+
+ `{`
+    char *s = "HI!";
+
+    printf("%c\n", *s);
+
+    printf("%c\n", *(s+1));
+
+    printf("%c\n", *(s+2));
+ `}`
+`
