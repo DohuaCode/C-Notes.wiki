@@ -10,12 +10,12 @@
 
 `int* p`  declare pointer
 
-`p = &a`   pointer `p`  points on  address of a variable, `p`  is equal to address of `a` variable, for example `0x123`
+`p = &a`   pointer `p`  points location in memory, here  `p`  is equal to address of `a` variable, for example `0x123` and contains value `5`
 
-`*p = 5`  unpacks the value stored in address `p` and equals to `5`
+`*p `  unpacks the value stored in address `p` and in current case it equals to `5`
 
 
-`POINTER ` is a variable which stores a HEX address of  another variable, **has a memory address datatype**. Pointer points on the first element of data series like array of chars or integers.
+`POINTER ` is a variable which stores a HEX address of  another variable(memory location), **has a memory address datatype** only data, that  contains address can be assigned to it. Pointer points on the first element of data series like array of chars or integers.
 
 Pointer has an datatype designator **like int, char, float**
 If pointer has a INT designator it points on first 8 bytes of data, if char then first byte.
