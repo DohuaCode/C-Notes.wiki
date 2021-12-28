@@ -1,6 +1,6 @@
 **printf is formatted print**
 
-`printf("[some text ]%c[placeholder with type]\n[new line transition]"(), s[variable value with placeholder type]);`
+`printf("[some text ]%c[placeholder with type defined]\n[new line transition]", s[variable value according placeholder type]);`
 
 
 Placeholders types:
