@@ -1,1 +1,1 @@
-strcompare
+strcmp
