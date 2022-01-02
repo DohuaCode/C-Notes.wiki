@@ -1,2 +1,3 @@
 strcmp
 strcpy
+strlen
