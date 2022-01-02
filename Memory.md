@@ -68,3 +68,36 @@ If you initialize an array is automatically becomes a POINTER. Arrays and pointe
     `printf("%i\n", *(numbers + 5));`
     `printf("%i\n", *(numbers + 6));`
 `}`
+
+MALLOC = memory allocation. Requests the  specific amount of memory for storing the data:
+
+ This code copys string from one array to another, but first memory allocation is taking place with malloc function.
+`
+#include <cs50.h>
+#include <ctype.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main(void)
+
+{
+    char *s ="sweetpussy";
+
+    char *t = malloc(strlen(s) + 1); \\ request quantity of bites whith equals the size of `s` array plus 1 char for \0 in the end of the string
+
+    for (int i = 0, n = strlen(s) + 1; i < n; i++)
+    {
+
+        t[i] = s[i];
+
+    }
+
+    t[0] = toupper(t[0]);
+
+    printf("s: %s\n", s);
+    printf("t: %s\n", t);
+}
+ s:sweetpussy
+t:Sweetpussy
+`
