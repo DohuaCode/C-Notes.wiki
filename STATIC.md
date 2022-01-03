@@ -59,3 +59,4 @@ RETURNS 1 2 BECAUS WITH STATIC CHANGED VALUE OF COUNT SAVES BETVEEn FUNC CALLS
 
 LINKS
 [https://www.learn-c.org/en/Static](https://www.learn-c.org/en/Static)
+[https://www.geeksforgeeks.org/static-variables-in-c/](https://www.geeksforgeeks.org/static-variables-in-c/)
