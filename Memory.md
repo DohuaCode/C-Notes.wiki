@@ -97,6 +97,7 @@ int main(void)
 
     printf("s: %s\n", s);
     printf("t: %s\n", t);
+free(t); \\ clear memory allocation
 }
  s:sweetpussy
 t:Sweetpussy
