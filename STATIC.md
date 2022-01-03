@@ -55,3 +55,7 @@ RETURNS 1 2 BECAUS WITH STATIC CHANGED VALUE OF COUNT SAVES BETVEEn FUNC CALLS
 
 **STATIC FUNCTIONS**
 **By default, functions are global in C. If we declare a function with static, the scope of that function is reduced to the file containing it.**
+
+
+LINKS
+[https://www.learn-c.org/en/Static](https://www.learn-c.org/en/Static)
