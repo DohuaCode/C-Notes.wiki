@@ -161,3 +161,7 @@ void swap(int *a, int *b)
     *b = tmp;
 
 }`
+
+LINKS
+
+[https://www.geeksforgeeks.org/memory-layout-of-c-program/](https://www.geeksforgeeks.org/memory-layout-of-c-program/)
