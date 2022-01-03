@@ -1,6 +1,4 @@
 
-
-
 ![](https://drive.google.com/uc?id=1gQr5stf2WX2IGDjYb0PLSlyzgRZzECDE)
 
 GLOBALS = GLOBAL DATA, VARIABLES.
@@ -129,4 +127,37 @@ int main(void)
     y = x;        
 
     *y = 13;   
+}`
+
+PASS POINTERS TO SWAP FUNCTION FOR SWAPPING VARS FROM MAIN SCOPE
+
+
+`#include <stdio.h>
+
+void swap(int *a, int *b);
+
+int main(void)
+
+{
+   
+ int x = 1;
+    int y = 2;
+
+    printf("x is %i, y is %i\n", x, y);
+
+    swap(&x, &y);
+
+    printf("x is %i, y is %i\n", x, y);
+
+}
+
+void swap(int *a, int *b)
+
+{
+    int tmp = *a;
+
+    *a = *b;
+
+    *b = tmp;
+
 }`
