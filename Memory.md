@@ -1,3 +1,12 @@
+
+
+
+![](https://drive.google.com/uc?id=1gQr5stf2WX2IGDjYb0PLSlyzgRZzECDE)
+GLOBALS = GLOBAL DATA, VARIABLES.
+HEAP = FREE MEMORY
+STACK = ALLOCATED MEMORY
+
+
 `& `- gets an address of variable in memory 
 
 `a = 5 ` :`a` variable is equals to  value  `5`, if you go to address `a` you will get `5` value
