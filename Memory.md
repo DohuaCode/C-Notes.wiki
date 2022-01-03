@@ -102,3 +102,19 @@ free(t); \\ clear memory allocation
  s:sweetpussy
 t:Sweetpussy
 `
+
+IF you declare an empty pointers vithout variable, you have to allocate memory to it
+int main(void)
+{   
+    int *x;  
+    int *y; 
+
+    x = malloc(sizeof(int)); \\GOOOD                   
+
+    *x = 42;
+    ***y = 13; \\\CAN CAUSE SEGMENTATION FAULT   **
+
+    y = x;        
+
+    *y = 13;   
+}`
