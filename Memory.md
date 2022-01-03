@@ -2,8 +2,11 @@
 
 
 ![](https://drive.google.com/uc?id=1gQr5stf2WX2IGDjYb0PLSlyzgRZzECDE)
+
 GLOBALS = GLOBAL DATA, VARIABLES.
+
 HEAP = FREE MEMORY
+
 STACK = ALLOCATED MEMORY
 
 
