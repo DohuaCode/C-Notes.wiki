@@ -1,1 +1,2 @@
-MALLOC
+MALLOC 
+what returns?
