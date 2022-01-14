@@ -6,5 +6,7 @@
 Placeholders types:
 p  - pointer
 s - string
-i - integer
 c  - char
+u - unsigned int
+d/i- signed integer
+f - float, flot precision can be controlled with nubers near f, like %2.2f or %.2f
