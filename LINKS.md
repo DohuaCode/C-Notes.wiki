@@ -5,3 +5,5 @@ https://www.geeksforgeeks.org/
 [https://www.learn-c.org/en/Welcome](https://www.learn-c.org/en/Welcome)
 
 [https://www.tutorialspoint.com](https://www.tutorialspoint.com)
+
+[https://en.cppreference.com/w/](https://en.cppreference.com/w/)
