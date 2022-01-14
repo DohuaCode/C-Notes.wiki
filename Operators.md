@@ -1,1 +1,1 @@
-**Sizeof** - shows the size of something in bytes.
+**`Sizeof`** - shows the size of something in bytes.
