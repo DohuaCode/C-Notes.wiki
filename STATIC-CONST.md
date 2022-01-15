@@ -1,4 +1,5 @@
-STATIC keyvord allow variable to save its value betwenn function calls, in recursions for example.
+STATIC keyvord allow variable to save its value betwenn function calls, in recursions for example. 
+STATIC INITS WITH ZERO VALUE
 `#include<stdio.h>
 
 int runner()
