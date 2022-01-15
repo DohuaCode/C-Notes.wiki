@@ -57,7 +57,12 @@ RETURNS 1 2 BECAUS WITH STATIC CHANGED VALUE OF COUNT SAVES BETVEEn FUNC CALLS
 **By default, functions are global in C. If we declare a function with static, the scope of that function is reduced to the file containing it.**
 Same for global variables - if use static they become visible only for current dile
 
-CONST VAR
+CONST VAR WITH #DEFINE, replacement on stage of preprocessor
+
+![](https://drive.google.com/uc?id=1HYHQ1Vahf4Ez5v_Mt2q-KwQCadt9EMMv)
+![](https://drive.google.com/uc?id=1w0GKilZ89R-KC4tRUjxzpl6DPjpY9P7X)
+![](https://drive.google.com/uc?id=1S3JGhRfqko5pQLhxbqSHkUtOLLpm7Dp2)
+
 
 
 LINKS
