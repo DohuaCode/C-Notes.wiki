@@ -63,6 +63,8 @@ CONST VAR WITH #DEFINE, replacement on stage of preprocessor
 ![](https://drive.google.com/uc?id=1w0GKilZ89R-KC4tRUjxzpl6DPjpY9P7X)
 ![](https://drive.google.com/uc?id=1S3JGhRfqko5pQLhxbqSHkUtOLLpm7Dp2)
 
+CONSTANT - READ ONLY VAR!!!
+
 
 
 LINKS
