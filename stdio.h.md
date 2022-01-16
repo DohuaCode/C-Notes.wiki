@@ -11,6 +11,8 @@ u - unsigned int
 d/i- signed integer
 f - float, flot precision can be controlled with nubers near f, like %2.2f or %.2f
 
+**RETURNS QUANTITY OF PRINTED CHARS**
+
 
 
 ![](https://drive.google.com/uc?id=1pfNXcXLUJ5y8KWBI5oZtQhbjc79e38fj)
